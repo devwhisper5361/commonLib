@@ -1,1 +1,0 @@
-add_executable(threadSafeLoggerDemo main.cpp LogMessage.cpp LogBuffer.cpp)

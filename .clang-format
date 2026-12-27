@@ -18,7 +18,7 @@ PointerAlignment: Left
 ReferenceAlignment: Left
 DerivePointerAlignment: false
 
-NamespaceIndentation: None
+NamespaceIndentation: All
 AccessModifierOffset: -4
 
 SortIncludes: CaseSensitive
